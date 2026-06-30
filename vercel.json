@@ -2,9 +2,13 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
     "api/index.py": {
-      "excludeFiles": "{ml/**,data/**,api/model/**,test_providers.csv,**/*.ipynb,**/*.pptx,**/*.md,public/**}"
+      "includeFiles": "api/data/**",
+      "excludeFiles": "{ml/**,api/model/**,test_providers.csv,**/*.ipynb,**/*.pptx,**/*.md,public/**}"
     }
   },
+  "redirects": [
+    { "source": "/", "destination": "/index.html", "permanent": false }
+  ],
   "rewrites": [
     { "source": "/api/(.*)", "destination": "/api/index.py" }
   ]

@@ -1,7 +1,7 @@
 node_modules
 _fe_test.mjs
-ml
-data
+/ml
+/data
 test_providers.csv
 api/model
 *.ipynb
