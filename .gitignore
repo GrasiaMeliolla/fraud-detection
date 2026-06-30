@@ -1,0 +1,30 @@
+# secrets
+.env
+.env.local
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# notebook
+.ipynb_checkpoints/
+
+# notebook-only build artifact (the deployed backend does NOT use joblib)
+api/model/
+
+# raw dataset (downloaded by the notebook; not committed, not deployed)
+/data/
+test_providers.csv
+
+# vercel
+.vercel/
+
+# node (only used locally for testing; never deployed)
+node_modules/
+package-lock.json
+_fe_test.mjs
+
+# os
+.DS_Store

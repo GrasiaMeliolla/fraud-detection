@@ -1,0 +1,13 @@
+node_modules
+_fe_test.mjs
+ml
+data
+test_providers.csv
+api/model
+*.ipynb
+*.pptx
+*.md
+.venv
+venv
+__pycache__
+.ipynb_checkpoints
